@@ -1,0 +1,10 @@
+# Netlify configuration for easy deployment
+[build]
+  publish = "."
+  command = "echo 'Static site - no build needed'"
+
+# Redirect rules (optional - for SPA routing if needed later)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
